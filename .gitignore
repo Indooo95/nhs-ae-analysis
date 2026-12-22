@@ -1,0 +1,6 @@
+# Python toolbox and scratch files
+.venv/
+__pycache__/
+
+# Secrets (passwords, keys) - never upload these!
+.env
