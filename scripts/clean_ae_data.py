@@ -32,7 +32,7 @@ COLUMN_NAMES = {
 csv_files = sorted(RAW_DIR.glob("*.csv"))
 def clean_file(csv_path):
     df = pd.read_csv(csv_path)
-    df = df[df["Period"] != "TOTAL"]
+    df = df[df["Org Code"] != "TOTAL"]
     df["Parent Org"] = df["Parent Org"].str.strip()
     df = df.rename(columns=COLUMN_NAMES)
     month_text = df["period"].str.replace("MSitAE-", "")

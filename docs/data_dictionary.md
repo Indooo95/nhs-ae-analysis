@@ -5,7 +5,7 @@
 **One row =** one NHS organisation (trust or site) in one month.
 
 ## Known data-quality issues
-1. Last row is a TOTAL row. Remove it before analysis.
+1. Last row is a TOTAL row. Remove it before analysis. Filter on Org Code, not Period: the February 2026 file labels its TOTAL row with a month code in Period.
 2. Parent Org has trailing spaces in most rows. Trim them.
 3. Column header typo: "4-12 hs" should be "4-12 hrs".
 4. Period is a code (MSitAE-APRIL-2025), not a date. Convert it.
